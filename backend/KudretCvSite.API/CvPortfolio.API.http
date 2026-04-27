@@ -1,0 +1,6 @@
+@CvPortfolio.API_HostAddress = http://localhost:5114
+
+GET {{CvPortfolio.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

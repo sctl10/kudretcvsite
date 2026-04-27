@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="KudretCvSite.API/KudretCvSite.API.csproj" />
+  <Project Path="KudretCvSite.Application/KudretCvSite.Application.csproj" />
+  <Project Path="KudretCvSite.Core/KudretCvSite.Core.csproj" />
+  <Project Path="KudretCvSite.Infrastructure/KudretCvSite.Infrastructure.csproj" />
+</Solution>
